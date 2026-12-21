@@ -1,6 +1,6 @@
 """Generate the Android icon and splash screen from code.
 
-Usage: python mobile/tools/make_assets.py
+Usage: python tools/make_assets.py
 """
 
 from __future__ import annotations

@@ -7,7 +7,7 @@ package.domain = com.m24vc
 source.dir = .
 source.include_exts = py,png,jpg,jpeg,ttf,txt,md
 source.include_patterns = assets/*,assets/**/*
-source.exclude_patterns = bin/*,.buildozer/*,__pycache__/*,*.pyc,tests/*,tools/*
+source.exclude_patterns = bin/*,.buildozer/*,.github/*,.idea/*,.pytest_cache/*,.venv/*,__pycache__/*,*.pyc,tests/*,tools/*
 
 version = 1.0.0
 

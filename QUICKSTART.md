@@ -13,7 +13,7 @@ APK 目前支援 Android 7.0 以上、64 位元 `arm64-v8a` 裝置。Android 10
 ## 在 Windows 測試介面
 
 ```powershell
-cd D:\AI\EXIFframe_maker\mobile
+cd D:\AI\EXIFframe_maker_mobile
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
@@ -38,21 +38,23 @@ sudo apt update
 sudo apt install -y git zip unzip openjdk-17-jdk autoconf automake libtool \
   pkg-config zlib1g-dev libncurses5-dev libncursesw5-dev libtinfo5 \
   cmake libffi-dev libssl-dev python3-pip
-python3 -m pip install "git+https://github.com/kivy/buildozer.git" "cython==3.0.12"
+python3 -m pip install \
+  "git+https://github.com/kivy/buildozer.git@76bac28545c66bbcc671d49aca553a747d69608e" \
+  "cython==3.0.12"
 export JAVA_HOME=/usr/lib/jvm/java-17-openjdk-amd64
-cd /mnt/d/AI/EXIFframe_maker/mobile
+cd /mnt/d/AI/EXIFframe_maker_mobile
 bash tools/prepare_android_sdk.sh
 buildozer -v android debug
 ```
 
-APK 會輸出到 `mobile/bin/`。若 Windows 本機環境不完整，直接使用 GitHub
+APK 會輸出到 `bin/`。若 Windows 本機環境不完整，直接使用 GitHub
 Actions 的建置結果即可。
 
 ## 常見問題
 
 **一開啟就沒有 Logo**
 
-確認 `mobile/assets/logo/` 已隨程式打包；不要在封裝後才外掛 Logo。
+確認 `assets/logo/` 已隨程式打包；不要在封裝後才外掛 Logo。
 
 **大量照片處理很慢**
 
